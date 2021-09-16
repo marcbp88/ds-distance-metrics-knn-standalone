@@ -10,10 +10,9 @@ in this particular order:
 
 1. [Distance Metric in Python](1_Distance_Metric_Python.ipynb)
 2. [Distance Metric Exercise](2_Distance_Metric_Exercise.ipynb)
-3. [SOLUTION for Distance Metric Exercise](3_SOLUTION_Distance_Metric_Exercise.ipynb)
-4. [KNN in sklearn](4_KNN_sklearn.ipynb)
-5. [KNN Exercise](5_KNN_Exercise.ipynb)
-6. [KNN from scratch](6_KNN_from_scratch.ipynb)
+3. [KNN in sklearn](3_KNN_sklearn.ipynb)
+4. [KNN Exercise](4_KNN_Exercise.ipynb)
+5. [KNN from scratch](5_KNN_from_scratch.ipynb)
 
 The first notebook will teach you how different 
 distance metrics are calculated in python.
@@ -32,7 +31,7 @@ your own KNN Algorithm!
 Please use the requirements file in this repo to create a new environment for this task.
 
 ```BASH
-pyenv local 3.8.5
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
