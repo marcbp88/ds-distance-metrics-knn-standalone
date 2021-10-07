@@ -130,3 +130,10 @@ dmypy.json
 
 # Mac Stuff
 .DS_Store
+
+#data
+data/*.csv
+data/*.tsv
+data/*.zip
+data/*.gsv
+data/*.json
