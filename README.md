@@ -31,7 +31,7 @@ your own KNN Algorithm!
 Please use the requirements file in this repo to create a new environment for this task.
 
 ```BASH
-pyenv local 3.9.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
