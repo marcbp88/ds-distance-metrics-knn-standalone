@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-distance-metrics-knn/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-distance-metrics-knn/actions/workflows/workflow-02.yml)
+
 # Distance Metrics & K-Nearest Neighbors 
 
 In this repository, we practice different
